@@ -12,13 +12,13 @@ El proyecto está dividido en dos partes principales:
 Este proyecto fue creado utilizando [Vite](https://vitejs.dev/) con React y TypeScript. Para ejecutarlo localmenúte, sigue estos pasos:
 1. Asegúrate de tener Node.js instalado.
 2. En la raíz del proyecto, instala las dependencias:
-   `ash
-   npm installí
-   `
+   ```bash
+   npm install
+   ```
 3. Inicia el servidor de desarrollo:
-   `ash
+   ```bash
    npm run dev
-   `
+   ```
 4. Abre tu navegador en la URL que te indique la terminal (por lo general http://localhost:5173). Desde allí verás un menúú principal limpio que te permitirááá navegar entre ambas secciones del proyecto.
 ## Tecnologías Utilizadas
 - **React** (Componentes Funcionales)
